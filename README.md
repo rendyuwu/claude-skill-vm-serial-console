@@ -126,3 +126,7 @@ Check it offline with:
 ```
 node scripts/selfcheck.js
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
