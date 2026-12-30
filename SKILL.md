@@ -29,8 +29,8 @@ Claude never holds host access.
 Some steps below name a screenshot as *(image: `file.png`)*. The files are in
 `docs/images/` inside this skill's folder. When asking the user to do such a
 step, send that image along, by path, with a file-sending tool. If no such tool
-is available, point the user to the walkthrough in `README.md`, which shows the
-same images.
+is available, give the user its link instead:
+`https://github.com/rendyuwu/claude-skill-vm-serial-console/blob/main/docs/images/<file>`
 
 Never open or read these images. They are for the user; Claude gains nothing
 from them and each one costs context.

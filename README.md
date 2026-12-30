@@ -40,7 +40,7 @@ not connected, open the extension and sign in again.
 Clone into your personal skills folder:
 
 ```
-git clone <this-repo-url> ~/.claude/skills/vm-serial-console
+git clone https://github.com/rendyuwu/claude-skill-vm-serial-console ~/.claude/skills/vm-serial-console
 ```
 
 To share it with one project instead, clone into `.claude/skills/vm-serial-console`
